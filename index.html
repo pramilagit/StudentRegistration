@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>IPST Academy - Student Registration</h2>
+
+    <form action="save_student.php" method="POST">
+
+        <label>Student Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Phone:</label>
+        <input type="text" name="phone">
+
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="Linux">Linux Administration</option>
+            <option value="Networking">Networking</option>
+            <option value="DevOps">DevOps</option>
+            <option value="Cloud">Cloud Computing</option>
+        </select>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</body>
+</html>
